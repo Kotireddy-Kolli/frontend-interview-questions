@@ -1,0 +1,23 @@
+.item {
+    margin-left: 2rem;
+}
+
+.folder {
+    cursor: pointer;
+    margin-top: 0.2rem;
+    margin-bottom: 0.2rem;
+    width: fit-content;
+}
+
+.folder-name {
+    font-weight: bold;
+    background-color: rgb(212, 212, 232, 0.7);
+    padding: 0.2rem 0.4rem;
+    width: 300px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.file-name {
+    color: darkslategray;
+}
