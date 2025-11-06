@@ -1,0 +1,30 @@
+.product-list__container {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.product-list__item {
+  flex: 0 1 220px;   /* don't grow; can shrink if needed */
+  min-width: 160px;  /* items will wrap instead of shrinking below this */
+  box-sizing: border-box;
+  padding: 12px;
+  background: #fff;
+}
+
+.product-list__item img {
+  width: 100%;
+  object-fit: contain;
+}
+
+.product-list__item-text {
+  text-align: center;
+  color: black;
+}
+
+button.active {
+  background-color: blue;
+  color: white;
+}
